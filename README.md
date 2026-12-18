@@ -9,7 +9,7 @@ Lead Software Engineer, DevOps Lead and Cyber Security Analyst in England. I bui
 | Languages | TypeScript, Python, Go, Rust |
 | Backend | Node.js, NestJS, Hono, FastAPI, WebSockets |
 | Frontend | React, Next.js, Tailwind CSS |
-| Infra | AWS, Azure, Hetzner, Kubernetes, Docker, HAProxy, GitHub Actions |
+| Infra | AWS, Azure, Hetzner, OVHcloud, Kubernetes, Docker, HAProxy, GitHub Actions |
 | Data | PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, NATS |
 | Security | Wazuh SIEM/XDR, Kandji MDM, network monitoring |
 
