@@ -1,37 +1,37 @@
 # Thomas Burridge
 
-Lead Software Engineer, DevOps Lead & Cyber Security Analyst based in the United Kingdom.
+Lead Software Engineer, DevOps Lead and Cyber Security Analyst in England. I build web applications, run cloud infrastructure across several regions, and handle security operations (CompTIA CySA+).
 
-I architect modern web applications and manage cloud infrastructure across multiple regions. My work sits at the intersection of software development, DevOps, and cybersecurity.
+## Stack
 
-## What I Work With
-
-**Languages:** TypeScript, JavaScript, Python, Go
-
-**Backend:** Node.js, NestJS, Express, WebSockets, FastAPI
-
-**Frontend:** React, Next.js, Tailwind CSS
-
-**Infrastructure:** AWS, Azure, Kubernetes, Docker, HAProxy, CI/CD
-
-**Data:** PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, NATS
-
-**Security:** Wazuh SIEM/XDR, Kandji MDM, Network Monitoring | CompTIA CySA+
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, Python, Go, Rust |
+| Backend | Node.js, NestJS, Hono, FastAPI, WebSockets |
+| Frontend | React, Next.js, Tailwind CSS |
+| Infra | AWS, Azure, Hetzner, Kubernetes, Docker, HAProxy, GitHub Actions |
+| Data | PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, NATS |
+| Security | Wazuh SIEM/XDR, Kandji MDM, network monitoring |
 
 ## Projects
 
-**[EnterpriseNest](https://github.com/TheGoatedDev/EnterpriseNest)** — Enterprise-level API framework built on NestJS. Domain-driven design with onion, clean, and hexagonal architecture patterns.
+### Infrastructure
 
-**[NearIRM](https://irm.nearlunar.com)** — Multi-tenant incident response management system with real-time alerting and multi-channel notification delivery (email, Slack, webhooks, web push).
+- [Hetzner-Cloud-Radar](https://github.com/TheGoatedDev/Hetzner-Cloud-Radar): tracks availability of Hetzner Cloud server types.
+- [hcloud-snipe](https://github.com/TheGoatedDev/hcloud-snipe): creates a Hetzner Cloud server as soon as a sold-out type is back in stock.
 
-**[GitRuley](https://github.com/TheGoatedDev/GitRuley)** — Mass GitHub repository ruleset editor. Bulk-manage rulesets across repositories without the manual tedium.
+### AI tooling
 
-**[All-The-Infra](https://github.com/TheGoatedDev/All-The-Infra)** — Production-ready Docker Compose reference with all the services you should ever need.
+- [trading212-mcp](https://github.com/TheGoatedDev/trading212-mcp): read-only MCP server for the Trading 212 API, over stdio or OAuth-protected Streamable HTTP.
+- [freecad-ai](https://github.com/TheGoatedDev/freecad-ai): chat panel inside FreeCAD that lets any ACP agent drive the live session.
 
-**[Omni Agent SDK](https://github.com/TheGoatedDev/omni-agent-sdk)** — One interface for AI coding agents. Unified TypeScript SDK with adapters for Claude, OpenAI Codex, and OpenCode — swap providers by changing a single import.
+### Apps
 
-## Get in Touch
+- **FlexCloud** (private): control plane for a cloud that sells managed open-source databases to developers and startups. Customers pick a service, plan and region; FlexCloud places and runs it, with usage-based billing and monthly caps.
+- [NearIRM](https://irm.nearlunar.com): multi-tenant incident response with real-time alerting over email, Slack, webhooks and web push.
+- [Did-They-Answer](https://github.com/TheGoatedDev/Did-They-Answer): scores how thoroughly the UK government engages with the petitions it answers.
+- [EnterpriseNest](https://github.com/TheGoatedDev/EnterpriseNest): NestJS API starter using domain-driven design with onion, clean and hexagonal architecture.
 
-- [thegoated.dev](https://thegoated.dev)
-- [LinkedIn](https://linkedin.com/in/thomas-nearlunar)
-- [thomas@thegoated.dev](mailto:thomas@thegoated.dev)
+## Contact
+
+[thegoated.dev](https://thegoated.dev) · [LinkedIn](https://linkedin.com/in/thomas-nearlunar) · [thomas@thegoated.dev](mailto:thomas@thegoated.dev)
